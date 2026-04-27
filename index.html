@@ -1,11 +1,245 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="uz">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0b1020" />
+    <meta
+        name="description"
+        content="Bomba darajadagi zamonaviy landing page — yorqin animatsiya, premium layout va kuchli vizual taassurot."
+    />
+    <title>Spectra — Bomba Landing Page</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./script.js" defer></script>
 </head>
 <body>
-    <script src="/script.js"></script>
+    <div class="page-shell">
+        <div class="ambient ambient-one"></div>
+        <div class="ambient ambient-two"></div>
+        <div class="ambient ambient-three"></div>
+        <div class="cursor-glow" aria-hidden="true"></div>
+
+        <header class="topbar">
+            <a class="brand" href="#home" aria-label="Spectra bosh sahifasi">
+                <span class="brand-mark">S</span>
+                <span class="brand-text">Spectra</span>
+            </a>
+
+            <nav class="nav">
+                <a href="#features">Foydalar</a>
+                <a href="#showcase">Showcase</a>
+                <a href="#results">Natija</a>
+            </nav>
+
+            <a class="nav-cta" href="#contact">Boshlash</a>
+        </header>
+
+        <main id="home">
+            <section class="hero">
+                <div class="hero-copy reveal">
+                    <p class="eyebrow">
+                        <span class="eyebrow-dot"></span>
+                        HTML • CSS • JS bilan yaratilgan premium tajriba
+                    </p>
+
+                    <h1>
+                        Ko‘rgan odam
+                        <span class="gradient-text">“voy!”</span>
+                        deydigan sayt.
+                    </h1>
+
+                    <p class="hero-description">
+                        Yorqin gradientlar, glassmorphism, kuchli tipografiya va
+                        silliq animatsiyalar bilan bitta sahifada kuchli taassurot
+                        qoldiradigan dizayn.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a class="primary-btn magnetic" href="#contact">Demo ko‘rish</a>
+                        <a class="secondary-btn magnetic" href="#showcase">Ishlayishini ko‘rish</a>
+                    </div>
+
+                    <div class="hero-stats">
+                        <div class="stat-card">
+                            <strong data-count="98">0</strong>
+                            <span>vizual wow</span>
+                        </div>
+                        <div class="stat-card">
+                            <strong data-count="24">0</strong>
+                            <span>soat ichida tayyor</span>
+                        </div>
+                        <div class="stat-card">
+                            <strong data-count="100">0</strong>
+                            <span>foiz moslashuvchan</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-visual reveal">
+                    <div class="visual-card main-card">
+                        <div class="card-badge">Live Experience</div>
+                        <div class="card-topline">
+                            <span>Performance</span>
+                            <span>+42%</span>
+                        </div>
+
+                        <div class="orbit">
+                            <div class="orbit-ring ring-one"></div>
+                            <div class="orbit-ring ring-two"></div>
+                            <div class="orbit-ring ring-three"></div>
+                            <div class="orbit-core">
+                                <span>UX</span>
+                            </div>
+                        </div>
+
+                        <div class="mini-metrics">
+                            <div>
+                                <strong>01</strong>
+                                <span>Hero impact</span>
+                            </div>
+                            <div>
+                                <strong>02</strong>
+                                <span>Scroll motion</span>
+                            </div>
+                            <div>
+                                <strong>03</strong>
+                                <span>Modern vibe</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="floating-chip chip-a">Smooth motion</div>
+                    <div class="floating-chip chip-b">Glass UI</div>
+                    <div class="floating-chip chip-c">Responsive</div>
+                </div>
+            </section>
+
+            <section class="section feature-grid reveal" id="features">
+                <div class="section-heading">
+                    <p class="eyebrow">
+                        <span class="eyebrow-dot"></span>
+                        Nega bu sayt boshqacha?
+                    </p>
+                    <h2>Har bir detal ko‘zni tortadi.</h2>
+                </div>
+
+                <div class="cards">
+                    <article class="feature-card">
+                        <div class="icon">✦</div>
+                        <h3>Animatsiyali fon</h3>
+                        <p>
+                            Yumshoq harakatlanadigan gradientlar va glow effektlar
+                            sahifani tirik ko‘rsatadi.
+                        </p>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="icon">▣</div>
+                        <h3>Premium layout</h3>
+                        <p>
+                            Qatlamlar, balans, bo‘sh joy va kuchli ranglar mukammal
+                            uyg‘unlashadi.
+                        </p>
+                    </article>
+
+                    <article class="feature-card">
+                        <div class="icon">⚡</div>
+                        <h3>Interaktiv JS</h3>
+                        <p>
+                            Cursor glow, count-up animatsiya va scroll reveal —
+                            saytga jon kiradi.
+                        </p>
+                    </article>
+                </div>
+            </section>
+
+            <section class="section showcase reveal" id="showcase">
+                <div class="showcase-copy">
+                    <p class="eyebrow">
+                        <span class="eyebrow-dot"></span>
+                        Kuchli taassurot
+                    </p>
+                    <h2>Landing page emas, mini tajriba.</h2>
+                    <p>
+                        Ushbu sahifa oddiy “template” emas. U brending, reklama,
+                        portfolio yoki startup uchun ko‘zga tashlanadigan birinchi
+                        taassurot yaratadi.
+                    </p>
+
+                    <div class="checklist">
+                        <div>✔ Kuchli visual hierarchy</div>
+                        <div>✔ Mobilga mos responsive dizayn</div>
+                        <div>✔ Tiniq matn va ravshan kontrast</div>
+                    </div>
+                </div>
+
+                <div class="showcase-panel">
+                    <div class="panel-header">
+                        <span>Design system</span>
+                        <span class="pulse"></span>
+                    </div>
+
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <span class="timeline-dot"></span>
+                            <div>
+                                <strong>Hook</strong>
+                                <p>Birinchi soniyalarda e’tibor ushlanadi.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <span class="timeline-dot"></span>
+                            <div>
+                                <strong>Trust</strong>
+                                <p>Professional ranglar va tartib ishonch beradi.</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <span class="timeline-dot"></span>
+                            <div>
+                                <strong>Action</strong>
+                                <p>CTA tugmalar foydalanuvchini keyingi qadamga olib boradi.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section metrics reveal" id="results">
+                <div class="metric">
+                    <strong data-count="12">0</strong>
+                    <span>sekundlik “wow” effekti</span>
+                </div>
+                <div class="metric">
+                    <strong data-count="3">0</strong>
+                    <span>asosiy blok — hammasi toza</span>
+                </div>
+                <div class="metric">
+                    <strong data-count="60">0</strong>
+                    <span>fpsga yaqin silliq ko‘rinish</span>
+                </div>
+                <div class="metric">
+                    <strong data-count="1">0</strong>
+                    <span>kuchli taassurot uchun bitta sahifa yetarli</span>
+                </div>
+            </section>
+
+            <section class="section cta reveal" id="contact">
+                <div>
+                    <p class="eyebrow">
+                        <span class="eyebrow-dot"></span>
+                        Tayyor bo‘lsa boshlaymiz
+                    </p>
+                    <h2>Bu uslubni keyingi loyihangga ham moslab berish mumkin.</h2>
+                </div>
+
+                <a class="primary-btn magnetic" href="#home">Yuqoriga qaytish</a>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p>Made with HTML, CSS & JS — professional vibes only.</p>
+        </footer>
+    </div>
 </body>
 </html>
